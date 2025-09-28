@@ -1,0 +1,101 @@
+CUDA Available? False
+cpu
+EPOCH: 0 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.04401221498847008 Batch_id=937 Accuracy=92.27: 100%|█████████████████████████████████████████████| 938/938 [00:42<00:00, 21.88it/s] 
+
+Test set: Average loss: 0.0502, Accuracy: 9864/10000 (98.64%)
+
+EPOCH: 1 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.12923455238342285 Batch_id=937 Accuracy=98.00: 100%|█████████████████████████████████████████████| 938/938 [00:46<00:00, 20.21it/s] 
+
+Test set: Average loss: 0.0304, Accuracy: 9905/10000 (99.05%)
+
+EPOCH: 2 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.002407387364655733 Batch_id=937 Accuracy=98.41: 100%|████████████████████████████████████████████| 938/938 [00:47<00:00, 19.84it/s] 
+
+Test set: Average loss: 0.0274, Accuracy: 9920/10000 (99.20%)
+
+EPOCH: 3 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.03816816583275795 Batch_id=937 Accuracy=98.58: 100%|█████████████████████████████████████████████| 938/938 [00:47<00:00, 19.91it/s] 
+
+Test set: Average loss: 0.0238, Accuracy: 9924/10000 (99.24%)
+
+EPOCH: 4 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.007502893917262554 Batch_id=937 Accuracy=98.74: 100%|████████████████████████████████████████████| 938/938 [00:44<00:00, 20.95it/s] 
+
+Test set: Average loss: 0.0237, Accuracy: 9921/10000 (99.21%)
+
+EPOCH: 5 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.0017580862622708082 Batch_id=937 Accuracy=98.82: 100%|███████████████████████████████████████████| 938/938 [00:47<00:00, 19.57it/s] 
+
+Test set: Average loss: 0.0214, Accuracy: 9940/10000 (99.40%)
+
+EPOCH: 6 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.014826296828687191 Batch_id=937 Accuracy=99.08: 100%|████████████████████████████████████████████| 938/938 [00:48<00:00, 19.38it/s] 
+
+Test set: Average loss: 0.0166, Accuracy: 9945/10000 (99.45%)
+
+EPOCH: 7 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.020093688741326332 Batch_id=937 Accuracy=99.17: 100%|████████████████████████████████████████████| 938/938 [00:51<00:00, 18.27it/s] 
+
+Test set: Average loss: 0.0172, Accuracy: 9945/10000 (99.45%)
+
+EPOCH: 8 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.016794418916106224 Batch_id=937 Accuracy=99.16: 100%|████████████████████████████████████████████| 938/938 [00:54<00:00, 17.19it/s] 
+
+Test set: Average loss: 0.0165, Accuracy: 9947/10000 (99.47%)
+
+EPOCH: 9 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.009401110000908375 Batch_id=937 Accuracy=99.20: 100%|████████████████████████████████████████████| 938/938 [00:52<00:00, 17.74it/s] 
+
+Test set: Average loss: 0.0174, Accuracy: 9940/10000 (99.40%)
+
+EPOCH: 10 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.16269734501838684 Batch_id=937 Accuracy=99.27: 100%|█████████████████████████████████████████████| 938/938 [00:53<00:00, 17.39it/s] 
+
+Test set: Average loss: 0.0169, Accuracy: 9946/10000 (99.46%)
+
+EPOCH: 11 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.031255368143320084 Batch_id=937 Accuracy=99.24: 100%|████████████████████████████████████████████| 938/938 [00:53<00:00, 17.38it/s] 
+
+Test set: Average loss: 0.0173, Accuracy: 9944/10000 (99.44%)
+
+EPOCH: 12 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.032122086733579636 Batch_id=937 Accuracy=99.23: 100%|████████████████████████████████████████████| 938/938 [00:56<00:00, 16.57it/s] 
+
+Test set: Average loss: 0.0168, Accuracy: 9945/10000 (99.45%)
+
+EPOCH: 13 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.004033283330500126 Batch_id=937 Accuracy=99.28: 100%|████████████████████████████████████████████| 938/938 [01:00<00:00, 15.57it/s] 
+
+Test set: Average loss: 0.0179, Accuracy: 9943/10000 (99.43%)
+
+EPOCH: 14 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.021907217800617218 Batch_id=937 Accuracy=99.30: 100%|████████████████████████████████████████████| 938/938 [00:56<00:00, 16.55it/s] 
+
+Test set: Average loss: 0.0166, Accuracy: 9945/10000 (99.45%)
+
+EPOCH: 15 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.018339723348617554 Batch_id=937 Accuracy=99.27: 100%|████████████████████████████████████████████| 938/938 [01:02<00:00, 14.92it/s] 
+
+Test set: Average loss: 0.0169, Accuracy: 9951/10000 (99.51%)
+
+EPOCH: 16 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.0021775378845632076 Batch_id=937 Accuracy=99.30: 100%|███████████████████████████████████████████| 938/938 [00:58<00:00, 15.95it/s] 
+
+Test set: Average loss: 0.0170, Accuracy: 9948/10000 (99.48%)
+
+EPOCH: 17 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.002754366723820567 Batch_id=937 Accuracy=99.23: 100%|████████████████████████████████████████████| 938/938 [01:28<00:00, 10.60it/s] 
+
+Test set: Average loss: 0.0163, Accuracy: 9948/10000 (99.48%)
+
+EPOCH: 18 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.012533457018435001 Batch_id=937 Accuracy=99.27: 100%|████████████████████████████████████████████| 938/938 [01:52<00:00,  8.33it/s] 
+
+Test set: Average loss: 0.0170, Accuracy: 9947/10000 (99.47%)
+
+EPOCH: 19 <class 'torch.utils.data.dataloader.DataLoader'>
+Loss=0.08266045153141022 Batch_id=937 Accuracy=99.25: 100%|█████████████████████████████████████████████| 938/938 [01:42<00:00,  9.16it/s] 
+
+Test set: Average loss: 0.0164, Accuracy: 9946/10000 (99.46%)
